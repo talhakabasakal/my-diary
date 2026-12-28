@@ -1,20 +1,18 @@
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'pages/home_page.dart';
+import 'app/app.dart';
+import 'app/dependencies.dart';
 
 void main() {
-  runApp(const MyApp());
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Benim Günlüğüm',
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: const HomePage(),
-    );
-  }
+  runApp(
+    App(
+      createDependencies: () => Dependencies(
+        useDemoData: const bool.fromEnvironment(
+          'DEMO_DATA',
+          defaultValue: !kReleaseMode,
+        ),
+      ),
+    ),
+  );
 }
