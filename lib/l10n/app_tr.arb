@@ -1,0 +1,237 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Benim Günlüğüm",
+  "navHome": "Ana Sayfa",
+  "navCalendar": "Takvim",
+  "navStats": "İstatistik",
+  "navProfile": "Profil",
+  "loginSubtitle": "Günlük hedeflerine odaklan ve ilerlemeni takip et",
+  "emailLabel": "E-posta",
+  "passwordLabel": "Şifre",
+  "rememberMe": "Beni Hatırla",
+  "forgotPassLink": "Şifremi Unuttum?",
+  "loginBtn": "Giriş Yap",
+  "noAccountPrompt": "Hesabın yok mu?",
+  "registerLink": "Kayıt Ol",
+  "registerHeadline": "Yeni Hesap Oluştur",
+  "registerSubtitle": "Benim Günlüğüm ile planlı yaşamaya başla",
+  "fullNameLabel": "Ad Soyad",
+  "confirmPassLabel": "Şifre Tekrar",
+  "termsText": "Kullanım koşullarını ve gizlilik politikasını kabul ediyorum",
+  "registerBtn": "Kayıt Ol",
+  "hasAccountPrompt": "Zaten hesabın var mı?",
+  "loginLink": "Giriş Yap",
+  "forgotHeadline": "Şifre Sıfırlama",
+  "forgotSubtitle": "Kayıtlı e-posta adresini gir, şifre sıfırlama bağlantısını hemen gönderelim.",
+  "sendResetBtn": "Sıfırlama Bağlantısı Gönder",
+  "resetSentTitle": "E-posta Gönderildi!",
+  "resetSentDesc": "{email} adresine şifre sıfırlama bağlantısı iletildi.",
+  "@resetSentDesc": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "backToLoginBtn": "Giriş Ekranına Dön",
+  "logoutBtn": "Çıkış Yap",
+  "snackWelcome": "Hoş geldin, {name}!",
+  "@snackWelcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "snackRegistered": "Hesabın oluşturuldu, hoş geldin {name}!",
+  "@snackRegistered": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "snackResetSent": "Şifre sıfırlama bağlantısı gönderildi",
+  "snackLogout": "Oturum kapatıldı",
+  "snackPassMismatch": "Şifreler eşleşmiyor",
+  "dailyProgress": "Günlük İlerleme",
+  "progressText": "{total} görevden {done} tamamlandı",
+  "@progressText": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "done": {
+        "type": "String"
+      }
+    }
+  },
+  "todaysTasks": "Bugünün Görevleri",
+  "remainingText": "{n} görev kaldı",
+  "@remainingText": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "upcomingTasks": "Yaklaşan Görevler",
+  "viewAll": "Tümünü gör",
+  "fabNewTask": "Yeni Görev",
+  "addTaskHeader": "Görev Ekle",
+  "editTaskHeader": "Görevi Düzenle",
+  "taskTitleLabel": "Görev Başlığı *",
+  "taskTitlePlaceholder": "örn. Haftalık sprint planını tamamla",
+  "taskDescLabel": "Açıklama (İsteğe Bağlı)",
+  "taskDescPlaceholder": "Notlar veya alt adımlar ekleyin...",
+  "dateLabel": "Tarih",
+  "dayToday": "Bugün",
+  "dayTomorrow": "Yarın",
+  "startTimeLabel": "Başlangıç",
+  "endTimeLabel": "Bitiş",
+  "timeRangeLabel": "Saat Aralığı",
+  "categoryLabel": "Kategori",
+  "priorityLabel": "Öncelik",
+  "prioLow": "Düşük",
+  "prioMedium": "Orta",
+  "prioHigh": "Yüksek",
+  "reminderTitle": "Hatırlatıcı",
+  "reminderSub": "15 dakika önce bildirim gönder",
+  "cancelBtn": "İptal",
+  "saveTaskBtn": "Görevi Kaydet",
+  "updateTaskBtn": "Görevi Güncelle",
+  "allFilter": "Tümü",
+  "catWork": "İş",
+  "catPersonal": "Kişisel",
+  "catHealth": "Sağlık",
+  "catLearning": "Eğitim",
+  "emptyFilter": "Bu kategoride bugün görev bulunmuyor.",
+  "legendDone": "%100",
+  "legendPartial": "Kısmi",
+  "selectedDayTasks": "Seçili Günün Görevleri",
+  "dayStats": "{done} tamamlandı · {pending} bekliyor",
+  "@dayStats": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "pending": {
+        "type": "int"
+      }
+    }
+  },
+  "noDayTasks": "Bu tarih için kayıtlı görev bulunmuyor.",
+  "completionRate": "Tamamlama Oranı",
+  "bestDayLabel": "En Verimli Gün",
+  "weeklyProgress": "Haftalık İlerleme",
+  "weeklySub": "Günlük tamamlanma yüzdesi",
+  "thisWeek": "Bu Hafta",
+  "completedLabel": "Tamamlanan",
+  "pendingLabel": "Bekleyen",
+  "categoryBreakdown": "Kategori Dağılımı",
+  "tasksUnit": "görev",
+  "notifSection": "Bildirim Tercihleri",
+  "dailyReminder": "Günlük Hatırlatıcı",
+  "dailyReminderSub": "Her sabah 08:30'da planı hatırlat",
+  "eveningSummary": "Akşam Özeti",
+  "eveningSummarySub": "21:00'de gün sonu değerlendirmesi",
+  "appearanceSection": "Görünüm ve Dil",
+  "darkThemeTitle": "Karanlık Tema",
+  "darkThemeSub": "Açık ve koyu görünüm arasında geç",
+  "languageTitle": "Uygulama Dili",
+  "selectLangTitle": "Uygulama Dili Seçin",
+  "editProfileTitle": "Profil Bilgilerini Düzenle",
+  "saveProfileBtn": "Kaydet",
+  "snackProfileUpdated": "Profil bilgileri güncellendi",
+  "appVersionText": "Sürüm 1.0",
+  "statusLabel": "Durum",
+  "statusDone": "Tamamlandı",
+  "statusPending": "Devam Ediyor",
+  "markDoneBtn": "Tamamlandı Olarak İşaretle",
+  "markUndoneBtn": "Tamamlanmadı Olarak İşaretle",
+  "editBtn": "Düzenle",
+  "deleteBtn": "Sil",
+  "okBtn": "Tamam",
+  "snackDone": "Görev tamamlandı olarak işaretlendi",
+  "snackUndone": "Görev tekrar aktif listeye alındı",
+  "snackSaved": "Yeni görev başarıyla eklendi",
+  "snackUpdated": "Görev güncellendi",
+  "snackDeleted": "Görev silindi",
+  "snackLang": "Dil Türkçe olarak ayarlandı",
+  "greetingMorning": "Günaydın!",
+  "greetingAfternoon": "İyi günler!",
+  "greetingEvening": "İyi akşamlar!",
+  "longDatePattern": "EEEE, d MMMM",
+  "dateWithNote": "{date} ({note})",
+  "@dateWithNote": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "vsLastWeek": "Geçen haftaya göre {sign}%{value}",
+  "@vsLastWeek": {
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "noLastWeekData": "Geçen hafta için veri yok",
+  "bestDaySub": "%{percent} görev tamamlandı",
+  "@bestDaySub": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "noStatsYet": "Henüz tamamlanan görev yok",
+  "streakBadge": "{n} Günlük Seri",
+  "@streakBadge": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryStats": "{done}/{total} görev ({percent}%)",
+  "@categoryStats": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "noUpcomingTasks": "Yaklaşan görev bulunmuyor.",
+  "requiredField": "Bu alan zorunludur",
+  "invalidEmail": "Geçerli bir e-posta adresi girin",
+  "passwordTooShort": "Şifre en az {min} karakter olmalı",
+  "@passwordTooShort": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "termsRequired": "Devam etmek için koşulları kabul edin",
+  "invalidCredentials": "E-posta veya şifre hatalı",
+  "emailInUse": "Bu e-posta adresi zaten kayıtlı",
+  "endBeforeStart": "Bitiş saati başlangıçtan sonra olmalı",
+  "genericError": "Bir sorun oluştu, tekrar deneyin",
+  "retryBtn": "Tekrar Dene",
+  "togglePasswordVisibility": "Şifreyi göster veya gizle"
+}
